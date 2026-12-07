@@ -1,7 +1,7 @@
 {
   "repo_url": "https://github.com/TarunTheDev/CareerVibe-AI",
   "config": {
-    "baseMs": 60,
+    "baseMs": 15,
     "typoRate": 0.04,
     "naturalPauses": true,
     "backspace": true,
@@ -14,24 +14,24 @@
       "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/.env.example",
       "local": null,
       "source": "api",
-      "done": false,
-      "chars_done": 1500
+      "done": true,
+      "chars_done": 2039
     },
     {
       "path": ".gitignore",
       "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/.gitignore",
       "local": null,
       "source": "api",
-      "done": false,
-      "chars_done": 0
+      "done": true,
+      "chars_done": 1252
     },
     {
       "path": "package.json",
       "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/package.json",
       "local": null,
       "source": "api",
-      "done": false,
-      "chars_done": 0
+      "done": true,
+      "chars_done": 2732
     },
     {
       "path": "README.md",
@@ -39,7 +39,7 @@
       "local": null,
       "source": "api",
       "done": false,
-      "chars_done": 0
+      "chars_done": 6040
     },
     {
       "path": "tsconfig.json",
