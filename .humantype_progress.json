@@ -1,0 +1,1077 @@
+{
+  "repo_url": "https://github.com/TarunTheDev/CareerVibe-AI",
+  "config": {
+    "baseMs": 60,
+    "typoRate": 0.04,
+    "naturalPauses": true,
+    "backspace": true,
+    "thinkingPauses": true,
+    "variableRhythm": true
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/.env.example",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 1000
+    },
+    {
+      "path": ".gitignore",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/.gitignore",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/package.json",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/README.md",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tsconfig.json",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tsconfig.json",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "AUDIT.md",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/AUDIT.md",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components.json",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components.json",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "jsconfig.json",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/jsconfig.json",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "next.config.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/next.config.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "postcss.config.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/postcss.config.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tailwind.config.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tailwind.config.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "vercel.json",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/vercel.json",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": ".emergent/emergent.yml",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/.emergent/emergent.yml",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/api/ai-coach/route.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/api/ai-coach/route.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/api/chat/route.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/api/chat/route.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/api/gemini-sidebar/route.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/api/gemini-sidebar/route.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/char-preview/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/char-preview/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/compare/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/compare/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/error.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/error.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/global-error.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/global-error.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/globals.css",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/globals.css",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/landing-preview/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/landing-preview/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/layout.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/layout.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/loading.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/loading.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/login-preview/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/login-preview/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/login/auth.css",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/login/auth.css",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/login/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/login/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/minecraft-theme.css",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/minecraft-theme.css",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/preview-on/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/preview-on/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/profile/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/profile/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/retro-overrides.css",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/retro-overrides.css",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/review/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/review/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/settings/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/settings/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/signup/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/signup/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/world/page.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/world/page.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/CareerChangePaths.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/CareerChangePaths.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/DashboardWrapper.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/DashboardWrapper.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/FreshnessSystem.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/FreshnessSystem.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/HeroVideo.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/HeroVideo.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/JobCardNew.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/JobCardNew.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/JobsListView.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/JobsListView.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/landing-retro.css",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/landing-retro.css",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/LandingPage.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/LandingPage.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/LeftSidebar.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/LeftSidebar.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/LeftSidebarNew.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/LeftSidebarNew.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/MobileBottomBar.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/MobileBottomBar.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/MobileBottomNavNew.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/MobileBottomNavNew.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ModernDashboardLayout.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ModernDashboardLayout.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/GuideStrip.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/GuideStrip.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/Hotbar.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/Hotbar.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/McCharacter.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/McCharacter.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/PixelCharacter.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/PixelCharacter.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/PixelSprites.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/PixelSprites.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/ResumeLabTabs.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/ResumeLabTabs.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/Tour.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/Tour.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/pixel/ui.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/pixel/ui.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/RightSidebar.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/RightSidebar.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/RightSidebarNew.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/RightSidebarNew.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/SkillBoostDashboard.tsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/SkillBoostDashboard.tsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/TopHeader.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/TopHeader.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/accordion.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/accordion.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/alert-dialog.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/alert-dialog.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/alert.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/alert.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/avatar.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/avatar.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/badge.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/badge.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/breadcrumb.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/breadcrumb.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/button.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/button.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/calendar.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/calendar.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/card.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/card.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/carousel.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/carousel.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/chart.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/chart.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/checkbox.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/checkbox.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/collapsible.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/collapsible.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/command.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/command.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/context-menu.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/context-menu.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/dialog.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/dialog.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/drawer.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/drawer.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/dropdown-menu.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/dropdown-menu.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/form.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/form.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/hover-card.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/hover-card.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/input-otp.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/input-otp.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/input.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/input.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/label.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/label.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/menubar.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/menubar.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/navigation-menu.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/navigation-menu.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/pagination.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/pagination.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/popover.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/popover.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/progress.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/progress.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/radio-group.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/radio-group.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/resizable.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/resizable.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/scroll-area.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/scroll-area.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/select.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/select.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/separator.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/separator.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/sheet.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/sheet.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/sidebar.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/sidebar.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/skeleton.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/skeleton.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/slider.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/slider.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/sonner.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/sonner.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/switch.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/switch.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/table.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/table.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/tabs.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/tabs.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/textarea.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/textarea.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/toast.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/toast.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/toaster.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/toaster.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/toggle-group.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/toggle-group.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/toggle.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/toggle.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/tooltip.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/tooltip.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/UploadScreen.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/UploadScreen.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "hooks/use-mobile.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/hooks/use-mobile.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "hooks/use-toast.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/hooks/use-toast.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/agents/agents.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/agents/agents.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/agents/client.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/agents/client.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/agents/json.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/agents/json.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/agents/missions.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/agents/missions.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/agents/types.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/agents/types.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/authContext.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/authContext.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/firebase.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/firebase.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/realityScore.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/realityScore.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/resumeChecks.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/resumeChecks.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/salary.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/salary.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/skillNormalize.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/skillNormalize.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/skills/normalize.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/skills/normalize.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/userStorage.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/userStorage.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "lib/utils.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/lib/utils.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "memory/.gitkeep",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/memory/.gitkeep",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "public/media/poster.webp",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/public/media/poster.webp",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "scripts/remove-bg.js",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/scripts/remove-bg.js",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "app/test-dashboard/page.tsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/app/test-dashboard/page.tsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "components/ui/aspect-ratio.jsx",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/components/ui/aspect-ratio.jsx",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tests/agents.test.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tests/agents.test.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tests/career-craft.test.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tests/career-craft.test.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tests/salary.test.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tests/salary.test.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    },
+    {
+      "path": "tests/truth.test.mjs",
+      "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tests/truth.test.mjs",
+      "local": null,
+      "source": "api",
+      "done": false,
+      "chars_done": 0
+    }
+  ]
+}
