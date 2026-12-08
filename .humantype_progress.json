@@ -38,16 +38,16 @@
       "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/README.md",
       "local": null,
       "source": "api",
-      "done": false,
-      "chars_done": 6040
+      "done": true,
+      "chars_done": 9515
     },
     {
       "path": "tsconfig.json",
       "url": "https://raw.githubusercontent.com/TarunTheDev/CareerVibe-AI/main/tsconfig.json",
       "local": null,
       "source": "api",
-      "done": false,
-      "chars_done": 0
+      "done": true,
+      "chars_done": 795
     },
     {
       "path": "AUDIT.md",
@@ -55,7 +55,7 @@
       "local": null,
       "source": "api",
       "done": false,
-      "chars_done": 0
+      "chars_done": 700
     },
     {
       "path": "components.json",

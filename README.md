@@ -159,4 +159,77 @@ LLM_PROVIDER=groq
 # ── Firebase ────────────────────────────────
 NEXT_PUBLIC_FIREBASE_API_KEY=
 NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
-NEXT_P
+NEXT_PXT_PUBLIC_FIREBASE_PROJECT_ID=
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+NEXT_PUBLIC_FIREBASE_APP_ID=
+
+# ── Job APIs (optional — fallback AI if missing) ──
+ADZUNA_APP_ID=
+ADZUNA_APP_KEY=
+RAPIDAPI_KEY=
+FINDWORK_KEY=
+APIFY_KEY=
+
+# ── App ─────────────────────────────────────
+NEXT_PUBLIC_BASE_URL=http://localhost:3000
+```
+
+### 3. Run
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) �
+
+---
+
+## � Project Structure
+
+```
+CareerVibe-AI/
+├── app/
+│   ├── api/
+│   │   ├── [[...path]]/     # Central AI proxy (Groq → Gemini → Local)
+│   │   ├── ai-coach/        # Career coaching endpoint
+│   │   ├── chat/            # Gemini chat endpoint
+│   │   └── gemini-sidebar/  # Sidebar AI endpoint
+│   ├── login/               # Auth pages
+│   ├── signup/
+│   ├── profile/             # User profile
+│   ├── settings/            # App settings
+│   ├── compare/             # Job comparison tool
+│   ├── world/               # Career world map
+│   ├── loading.js           # Instant loading screen
+│   ├── layout.js            # Root layout
+│   └── page.js              # Main dashboard
+├── components/
+│   ├── LandingPage.js       # Landing page
+│   ├── LeftSidebar.js       # Navigation sidebar
+│   ├── RightSidebar.js      # AI insights panel
+│   ├── CareerChangePaths.js # Career path simulator
+│   ├── FreshnessSystem.js   # Job freshness detection
+│   ├── ModernDashboardLayout.js
+│   └── pixel/               # Pixel art UI components
+├── lib/
+│   ├── firebase.js          # Firebase config
+│   ├── authContext.js       # Auth context
+│   ├── realityScore.mjs     # Reality Score™ engine
+│   ├── salary.mjs           # Salary normalization
+│   └── skills/
+│       └── normalize.mjs    # Skill canonicalization
+├── vercel.json              # Vercel deployment config
+└── public/                  # Static assets
+```
+
+---
+
+## � What Makes CareerVibe Unique
+
+| Feature | CareerVibe | LinkedIn | Indeed | Resume.io |
+|---------|-----------|----------|--------|| ❌ |
+| Multi-API Job Aggregation | ✅ | ❌ | ❌ | ❌ |
+| AI Fallback (100% uptime) | ✅ | ❌ | ❌ | ❌ |
+| Career Path Simulator | ✅ | Partial | ❌ | ❌ |
+| Free | ✅ | Pa

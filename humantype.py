@@ -223,7 +223,7 @@ def github_api(path, token=None):
     url = f'https://api.github.com{path}'
     req = urllib.request.Request(url)
     req.add_header('Accept', 'application/vnd.github.v3+json')
-    req.add_header('User-Agent', 'HumanType/3.0')
+    req.add_header('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
     if token:
         req.add_header('Authorization', f'token {token}')
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -231,7 +231,7 @@ def github_api(path, token=None):
 
 def fetch_raw_url(url, token=None):
     req = urllib.request.Request(url)
-    req.add_header('User-Agent', 'HumanType/3.0')
+    req.add_header('User-Agent', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
     if token:
         req.add_header('Authorization', f'token {token}')
     with urllib.request.urlopen(req, timeout=20) as resp:
